@@ -2,6 +2,10 @@
 
 Adds **UART0** serial communication to the timer-interrupt clock from [tiva-timer-clock](https://github.com/kadir-y/tiva-timer-clock). The time can be set and text can be sent to the LCD from the PC serial port application (or any serial terminal).
 
+![Tiva C LaunchPad showing text and time received over UART on a 16x2 LCD](docs/hardware.jpg)
+
+*Running on the board: line 1 shows `From PC` (sent with `*From PC=`), line 2 shows the clock set from the PC.*
+
 ## What it does
 
 - Timer0A fires an interrupt every second; the time is shown on line 2 of the LCD.
